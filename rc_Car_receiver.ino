@@ -1,11 +1,9 @@
+//AEROTECHPROJECT SUBSCRIBE
+
 #include <WiFi.h>
 #include <esp_now.h>
 #include <esp_wifi.h>
 
-// =================================
-// HAND CONTROLLED CAR
-// ESP32 RECEIVER
-// =================================
 
 // L298N MOTOR PINS
 #define IN1 26
