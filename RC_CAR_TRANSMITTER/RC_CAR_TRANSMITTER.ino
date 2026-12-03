@@ -1,13 +1,12 @@
-
+//AEROTECHPROJECT SUBSCRIBE
 #include <WiFi.h>
 #include <esp_now.h>
 #include <esp_wifi.h>
 #include <Wire.h>
 #include <math.h>
 
-// =================================
-// AEROTECHPROJECT - GLOVE TRANSMITTER
-// =================================
+
+
 
 #define MPU_ADDR 0x68
 #define SDA_PIN 21
